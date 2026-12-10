@@ -1,0 +1,20 @@
+# Real people's voices and derived audio: never commit
+*.wav
+*.opus
+*.ogg
+*.mp3
+*.m4a
+Voices/
+data/
+clones/
+ref/
+participants.csv
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+
+# macOS
+.DS_Store
