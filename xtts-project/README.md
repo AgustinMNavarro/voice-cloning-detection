@@ -26,7 +26,7 @@ fairseq is not compatible with the XTTS environment, so the detector has its own
 | 7. Metrics | `python3 src/xtts_project/compute_metrics.py clean` (and `phone`, `voip`) | `results/metrics_<condition>.csv` |
 
 Key settings: XTTS v2 with `max_ref_length` and `gpt_cond_len` raised to 90 s (defaults
-10 s and 12 s), fixed seed per sentence; detector `nii-yamagishilab/wav2vec-large-anti-deepfake`
+30 s and 6 s), fixed seed per sentence; detector `nii-yamagishilab/wav2vec-large-anti-deepfake`
 used without fine-tuning, decision threshold 0.5 (authors' default); every clip mono,
 16 kHz, silence-trimmed with the same rule.
 

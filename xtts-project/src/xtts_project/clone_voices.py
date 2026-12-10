@@ -24,11 +24,11 @@ MANIFEST = ROOT / "data" / "manifest_clones.csv"
 
 MODEL = "tts_models/multilingual/multi-dataset/xtts_v2"
 DURATIONS = [15, 30, 60, 90]
-# XTTS defaults only use the first 12 s (GPT latents) and 10 s (speaker embedding)
+# XTTS defaults only use the first 6 s (GPT latents) and 30 s (speaker embedding)
 # of the reference. We raise both limits so every duration is really used.
 MAX_REF_LENGTH = 90
 GPT_COND_LEN = 90
-GPT_COND_CHUNK_LEN = 4   # XTTS default: latents averaged over 4 s chunks
+GPT_COND_CHUNK_LEN = 4   # value in the XTTS model config: latents averaged over 4 s chunks
 SEED = 1234              # same seed for the same sentence across durations
 
 SENTENCES = {
